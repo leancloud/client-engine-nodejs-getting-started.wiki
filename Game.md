@@ -1,5 +1,3 @@
-## Game
-
 要使用 Game 来实现游戏的逻辑，必须先了解 Game 的生命周期。
 
 > Game 的 API 文档可以在 [这里](https://client-engine-server.leanapp.cn/docs/classes/_game_.game.html) 找到，供您在需要的时候参考。
